@@ -39,6 +39,8 @@ It helps businesses monitor financial performance, identify sales trends, analyz
 🎯 Project Objective
 
 To transform raw financial data into meaningful business insights using Power BI and Excel, enabling better financial analysis, performance monitoring, and strategic decision-making.
+screenshot of projects
+https://github.com/AkashAnalytix/Financial-Intelligence-dashboard/blob/main/financial%20intelligence%20dashboard.png
 
 🚀 Future Scope
 
